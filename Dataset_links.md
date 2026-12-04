@@ -42,18 +42,3 @@ pipeline:
 3.  **Fine-tuning:** Fine-tune and evaluate the VulSight-CNN and
     VulSight-MLP vulnerability classifiers on the selected labelled
     datasets.
-
-## Access Notes
-
--   Open the links using a Google account that has permission to access
-    the files.
--   If a link does not open, request access from the dataset owner.
--   Check each dataset's accompanying documentation for its structure,
-    labels, splits, and any usage or licensing requirements before
-    running experiments.
-
-## Reproducibility
-
-For reproducible experiments, record the dataset version, preprocessing
-steps, train/validation/test split, tokenizer version, model
-configuration, and random seed used for each run.
