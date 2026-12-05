@@ -14,17 +14,27 @@ Trained CNN-based vulnerability detection model using the REVEAL dataset.
 
 [**Access Model Files**](https://drive.google.com/drive/folders/1_2q1aZuMX0bHOjCQPfEG2fBKmNLMJgsc?usp=sharing)
 
-### 3. VulSight-MLP-Devign
+### 3. VulSight-CNN-mvd
+Trained CNN-based vulnerability detection model using the mvd dataset.
+
+[**Access Model Files**](https://drive.google.com/file/d/1-Z6c4Ujtrf6DRdLY24wRdZ_jgPadfgcz/view?usp=sharing)
+
+### 4. VulSight-MLP-Devign
 Trained MLP-based vulnerability detection model using the Devign dataset.
 
 [**Access Model Files**](https://drive.google.com/drive/folders/1kAG3_5AprYFmJqAIsYbxtT3pqaFO490u?usp=sharing)
 
-### 4. VulSight-MLP-REVEAL
+### 5. VulSight-MLP-REVEAL
 Trained MLP-based vulnerability detection model using the REVEAL dataset.
 
 [**Access Model Files**](https://drive.google.com/drive/folders/1A8wJkbLObINMMtgadFlNPH4VhQfU7xHw?usp=sharing)
 
-### 5. VulSight Pre-trained Model
+### 6. VulSight-MLP-mvd
+Trained MLP-based vulnerability detection model using the mvd dataset.
+
+[**Access Model Files**](https://drive.google.com/file/d/1NAWy6TO-HvqekHd5qJZGFBqdWxKDEC4N/view?usp=sharing)
+
+### 7. VulSight Pre-trained Model
 Contains the pre-trained model artifacts used as the foundation for downstream vulnerability detection tasks.
 
 [**Access Pre-trained Model Files**](https://drive.google.com/drive/folders/1rJ3RtYbfpD4img7pomJ9Zglph6AnXiNu?usp=sharing)
